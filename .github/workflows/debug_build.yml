@@ -34,6 +34,7 @@ jobs:
         fetch-depth: 1
     - name: Patch
       run: python3 patch.py
+           python3 patch2.py
     - name: Validation
       uses: gradle/actions/wrapper-validation@v6.5.0
 
